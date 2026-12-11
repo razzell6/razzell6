@@ -28,5 +28,5 @@ Mahasiswa **Sistem Informasi** di **Universitas Negeri Semarang (UNNES)** yang t
 
 ---
 
-### 📊 Statistik GitHub
-![GitHub Streak](https://demolab.com?user=razzell6&theme=tokyonight&hide_border=true)
+[### 📊 Statistik GitHub
+![GitHub Streak](https://streak-stats.https://demolab.com?user=razzell6&theme=tokyonight&hide_border=true)
