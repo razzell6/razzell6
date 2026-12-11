@@ -27,6 +27,3 @@ Mahasiswa **Sistem Informasi** di **Universitas Negeri Semarang (UNNES)** yang t
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
-
-[### 📊 Statistik GitHub
-![GitHub Streak](https://streak-stats.https://demolab.com?user=razzell6&theme=tokyonight&hide_border=true)
