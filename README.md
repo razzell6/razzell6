@@ -2,7 +2,8 @@
 
 Mahasiswa **Sistem Informasi** di **Universitas Negeri Semarang (UNNES)** yang tertarik pada pengembangan web modern, analisis sistem, dan pendukung keputusan (*decision support*).
 
-- 🔭 Saat ini sedang membangun: **Web Portofolio Pribadi** & mendalami **Web Development** serta **Keamanan Siber**
+- 🌐 Web Portofolio: **[hafidzraharjo-portofolio.vercel.app](https://vercel.app)**
+- 🔭 Saat ini sedang mendalami **Web Development** serta **Keamanan Siber**
 - 🌱 Sedang mempelajari: **Next.js, React, PostgreSQL (Supabase), & Analisis Keputusan (AHP / Profile Matching)**
 - 📫 Kontak: **hafidzraharjo123@gmail.com**
 
